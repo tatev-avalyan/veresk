@@ -1,0 +1,32 @@
+@import '@/assets/scss/modules/typography.scss';
+
+.requests-warning {
+  width: 100%;
+  max-width: 470px;
+}
+
+.requests-warning__title {
+  @include text-h2;
+  margin-bottom: var(--b-padding);
+}
+
+.requests-warning__description {
+  @include text-main;
+  margin-bottom: var(--b-gap-m);
+}
+
+.requests-warning__img {
+  width: 170px;
+  height: 170px;
+  margin-bottom: 53px;
+
+  svg {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+}
+
+.requests-warning__button {
+  width: 383px;
+}

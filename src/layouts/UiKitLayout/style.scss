@@ -1,0 +1,9 @@
+.ui-kit__main {
+  padding: 48px;
+}
+
+.ui-kit__title {
+  @include text-h0;
+  color: var(--Body);
+  margin-bottom: 32px;
+}

@@ -1,0 +1,16 @@
+{
+  "ru": {
+    "add_button": "Прикрепить файл",
+    "errors": {
+      "exceeded_size": "Превышен суммарный допустимый вес файлов",
+      "exceeded_number": "Превышено максимальное допустимое количество загружаемых файлов"
+    }
+  },
+  "en": {
+    "add_button": "Attach file",
+    "errors": {
+      "exceeded_size": "The total permissible file weight has been exceeded",
+      "exceeded_number": "The maximum allowed number of uploaded files has been exceeded"
+    }
+  }
+}

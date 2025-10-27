@@ -1,0 +1,38 @@
+.accordion-item {
+  min-width: 360px;
+  width: 100%;
+
+  padding: 16px;
+
+  border-bottom: 1px solid var(--Border);
+}
+
+.accordion-item__icon {
+  color: var(--Icon);
+  transition: all 0.3s ease;
+
+  &.open {
+    transform: rotate(180deg);
+  }
+}
+
+.accordion-item__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  cursor: pointer;
+}
+
+.accordion-item__title {
+  font-size: 15px;
+  line-height: 20px;
+}
+
+.accordion-item__body {
+  margin-top: 16px;
+}
+
+.accordion-item__text {
+  @include text-micro();
+}

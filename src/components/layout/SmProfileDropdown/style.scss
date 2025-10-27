@@ -1,0 +1,11 @@
+.profile-dropdwn__name {
+  @include text-sub-main;
+  color: var(--OnSurfaceTitle);
+  text-decoration: none;
+  text-wrap: nowrap;
+}
+
+.sm-text-button {
+  justify-content: flex-start;
+  // width: auto;
+}

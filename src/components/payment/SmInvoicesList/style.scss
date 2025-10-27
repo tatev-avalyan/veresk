@@ -1,0 +1,97 @@
+.payment-invoces-list {
+  display: flex;
+  flex-wrap: wrap;
+
+  margin-inline: calc(var(--b-padding) / -2);
+}
+
+// Cards
+
+.payment-invoces-list__item {
+  flex-basis: 100%;
+  
+  padding-inline: calc(var(--b-padding) / 2);
+  margin-bottom: var(--b-padding);
+  
+  @media (min-width: $sm) {
+    flex-basis: 50%;
+  }
+}
+
+.payment-invoces-list__card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--b-gap);
+
+  background-color: var(--Background);
+  border: 1px solid var(--Border);
+  border-radius: var(--b-border-radius);
+
+  padding: var(--b-padding);
+}
+
+// Header
+
+.payment-invoces-list__header {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--b-gap);
+}
+
+.payment-invoces-list__title {
+  @include text-sub-main;
+
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 700;
+
+  margin-bottom: calc(var(--b-padding) / 2);
+}
+
+.payment-invoces-list__number {
+  @include text-main();
+}
+
+.payment-invoces-list__year {
+  flex-shrink: 0;
+}
+
+// Body
+
+.payment-invoces-list__field {
+  @include text-mini;
+  color: var(--Label);
+
+  &:not(:last-child) {
+    margin-bottom: 4px;
+    
+    @media (min-width: $sm) {
+      margin-bottom: 8px;
+    }
+  }
+}
+
+// Footer
+
+.payment-invoces-list__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: self-end;
+  gap: var(--b-gap);
+}
+
+.payment-invoces-list__total-cost {
+  @include text-mini;
+  
+  @media (min-width: $sm) {
+    @include text-main;
+  }
+  
+  strong {
+    font-weight: 400;
+    
+    @media (min-width: $sm) {
+      font-weight: 700;
+    }
+  }
+}

@@ -1,0 +1,15 @@
+.tech-support-view {
+  width: 100%;
+
+  @media screen and (min-width: $sm) {
+    padding-inline: var(--b-padding);
+  }
+
+  @media screen and (min-width: $md) {
+    padding-inline: var(--b-padding-m);
+  }
+
+  @media screen and (min-width: $lg) { 
+    padding-inline: var(--b-padding-b);
+  }
+}

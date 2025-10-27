@@ -1,0 +1,52 @@
+.icons__grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.icons__cell {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+
+  width: 128px;
+  height: 128px;
+
+  padding: 4px;
+
+  border: {
+    width: 1px;
+    style: solid;
+    color: var(--Primary);
+    radius: 6px;
+  }
+
+  overflow-x: hidden;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+
+  &:hover {
+    background-color: var(--Primary);
+    overflow-x: visible;
+    color: var(--c-text-body-inverse);
+    transition: background-color 0.15s, color 0.15s;
+
+    .icons__icon-name {
+      background-color: var(--Primary);
+      transition: background-color 0.15s;
+    }
+  }
+}
+
+.icons__icon-name {
+  display: inline-block;
+  @include text-mini;
+
+  padding: 2px 4px;
+  border-radius: 4px;
+
+  transition: background-color 0.3s;
+}

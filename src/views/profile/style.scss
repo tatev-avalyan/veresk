@@ -1,0 +1,146 @@
+.profile {
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+
+  padding-block-start: 40px;
+}
+
+.profile-idents {
+  flex-grow: 1;
+}
+
+.profile-idents__content {
+  position: relative;
+  height: 100%;
+}
+
+.profile-settings {
+  margin-block-end: calc(var(--b-margin-block) * 3);
+}
+
+.profile-idents__search {
+  margin-block-end: var(--b-margin-block);
+  max-width: none;
+
+  @media (min-width: $md) {
+    max-width: var(--l-container-block);
+  }
+}
+
+.profile-idents__list {
+  .list__item {
+    flex: 0 0 50%;
+  }
+}
+
+.profile-idents__add-ident-wrapper {
+  min-height: 191px;
+}
+
+.profile-idents-loader {
+  position: absolute !important;
+}
+
+// Настройки
+.page-block {
+  margin-block-end: calc(var(--f-control-gap) * 6);
+}
+
+.page-block__title {
+  @include text-h1();
+
+  margin-block-end: 24px;
+}
+
+.page-block-row--button {
+  cursor: pointer;
+  color: unset;
+  text-decoration: none;
+}
+
+.page-block__column {
+  display: flex;
+  flex-direction: column;
+}
+
+.page-block__switcher {
+  padding-inline-start: var(--b-padding);
+  border-left: 1px solid var(--Border);
+}
+
+.settings__row {
+  margin-block-end: calc(var(--f-control-gap) * 3);
+  p {
+    margin: 0;
+  }
+}
+
+// Управление правами
+.rights-management__text {
+  width: var(--l-container-block);
+}
+
+.rights-management {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.rights-management__text {
+  margin-block-end: calc(var(--b-gap) * 3);
+}
+
+.rights-management__content {
+  flex-grow: 1;
+  position: relative;
+}
+
+.rights-management__list {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.rights-management__list-item {
+  flex: 0 1 calc(50% - var(--f-control-gap));
+  min-height: 82px;
+}
+
+// Раздел "Мои данные"
+
+.personal-info__buttons {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+
+  margin-block-start: calc(var(--b-gap) * 3);
+
+  width: 100%;
+}
+
+.personal-info__button--delete {
+  margin-block-start: calc(var(--b-gap) * 3);
+  @media (min-width: $sm) {
+    justify-content: flex-start;
+  }
+}
+
+.page-block-primary-button {
+  width: 100%;
+  @media (min-width: $sm) {
+    width: 328px;
+  }
+}
+
+// Добавление нового пользователя
+.new-user-sections__text {
+  padding-block-end: var(--b-padding-m);
+}
+
+.new-user-sections__checkboxes {
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--b-gap-m);
+}

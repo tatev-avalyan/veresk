@@ -1,0 +1,18 @@
+.add-ident-form__input {
+  margin-bottom: 16px;
+  .input__control {
+    @include text-h2();
+  }
+}
+
+.add-ident-form__buttons {
+  display: flex;
+  justify-content: center;
+
+  margin-top: 32px;
+  padding: 0 15px;
+}
+
+.add-ident-form__button {
+  width: 328px;
+}

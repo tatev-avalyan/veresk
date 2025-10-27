@@ -1,0 +1,49 @@
+.emergency-work-list__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+  width: 100%;
+  
+  margin-bottom: var(--b-padding-m);
+}
+.emergency-work-list__title {
+  @include text-h1;
+}
+
+.emergency-work-list__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--b-padding);
+}
+
+.emergency-work {
+  flex-basis: 100%;
+
+  height: auto;
+
+  background-color: var(--Error);
+  border-radius: 12px;
+
+  padding: var(--b-padding);
+
+  @media screen and (min-width: $sm) {
+    flex-basis: calc(50% - var(--b-padding) / 2);
+  }
+}
+
+.emergency-work__title {
+  @include text-main();
+  font-weight: 700;
+  color: var(--OnError);
+
+  margin-bottom: calc(var(--b-padding) / 2);
+  
+  @media screen and (min-width: $sm) {
+    margin-bottom: var(--b-padding);
+  }
+}
+
+.emergency-work__description {
+  color: var(--OnError);
+}

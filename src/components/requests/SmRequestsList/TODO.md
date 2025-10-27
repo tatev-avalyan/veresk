@@ -1,0 +1,1 @@
+Если импортировать правильный тип IRequestsGroup, то computed-переменной requestsGroups возникает какая-то ошибка boolean в типе

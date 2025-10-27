@@ -1,0 +1,64 @@
+.history-access-card {
+  .list__items {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .list__item {
+    padding: 0;
+    border: none;
+  }
+}
+
+.history-access-card__item {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--b-gap);
+
+  padding: var(--b-padding);
+  border-bottom: {
+    width: 1px;
+    style: solid;
+    color: var(--Border);
+  }
+  border-radius: 0;
+}
+
+.history-access-card__content {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.history-access-card__icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 40px;
+  height: 40px;
+
+  background-color: rgba(var(--Primary), 0.25);
+  border-radius: 12px;
+}
+
+.history-access-card__title {
+  @include text-main;
+}
+
+.history-access-card__subtitle {
+  @include text-mini;
+  color: var(--c-text-additional);
+}
+
+.history-access-card__date {
+  @include text-mini;
+}
+
+.history-access-card__entrance-item {
+  @include text-micro;
+}

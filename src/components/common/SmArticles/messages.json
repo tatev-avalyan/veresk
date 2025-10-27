@@ -1,0 +1,14 @@
+{
+  "ru": {
+    "all_news": "Все новости",
+    "no_news": "Нет новостей",
+    "files_list": "Скачать файлы для ознакомления",
+    "no_articles": "Нет статей"
+  },
+  "en": {
+    "all_news": "All news",
+    "no_news": "No news",
+    "files_list": "Download files for review",
+    "no_articles": "No articles"
+  }
+}

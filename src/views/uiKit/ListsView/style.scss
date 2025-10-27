@@ -1,0 +1,9 @@
+.lists__row {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.lists__column {
+  width: 450px;
+}

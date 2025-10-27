@@ -1,0 +1,138 @@
+@mixin text-h0() {
+  font-family: 'Montserrat';
+  font-weight: 700;
+  font-size: 25px;
+  line-height: 24px;
+
+  margin: 0;
+
+  @media (min-width: $sm) {
+    font-size: 38px;
+    line-height: 46px;
+  }
+}
+
+@mixin text-h1() {
+  font-family: 'Montserrat';
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 20px;
+
+  margin: 0;
+
+  @media (min-width: $sm) {
+    font-weight: 700;
+    font-size: 25px;
+    line-height: 32px;
+  }
+}
+
+@mixin text-h2() {
+  font-family: 'Montserrat';
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 20px;
+
+  margin: 0;
+
+  @media (min-width: $sm) {
+    font-weight: 700;
+    font-size: 17px;
+    line-height: 20px;
+  }
+
+  @media (min-width: $md) {
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 24px;
+  }
+}
+
+@mixin text-h3() {
+  font-family: 'Montserrat';
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 24px;
+
+  margin: 0;
+}
+
+@mixin text-main() {
+  font-family: 'Montserrat';
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 16px;
+
+  margin: 0;
+
+  @media (min-width: $sm) {
+    font-size: 17px;
+    line-height: 23px;
+  }
+}
+
+@mixin text-mini() {
+  font-family: 'Montserrat';
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 14px;
+
+  margin: 0;
+
+  @media (min-width: $sm) {
+    font-size: 15px;
+    line-height: 18px;
+  }
+}
+
+@mixin text-micro() {
+  font-family: 'Montserrat';
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 16px;
+
+  margin: 0;
+}
+
+@mixin text-sub-main() {
+  font-family: 'Montserrat';
+  font-weight: 400;
+  font-size: 11px;
+  line-height: 12px;
+
+  margin: 0;
+
+  @media (min-width: 512px) {
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 17px;
+  }
+
+  @media (min-width: $sm) {
+    font-size: 17px;
+    line-height: 20px;
+  }
+}
+
+@mixin text-btn-main() {
+  font-family: 'Montserrat';
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 20px;
+
+  margin: 0;
+
+  @media (min-width: $sm) {
+    font-size: 17px;
+    line-height: 20px;
+  }
+}
+
+@mixin text-btn-mini() {
+  font-family: 'Montserrat';
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 16px;
+
+  margin: 0;
+}

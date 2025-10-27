@@ -1,0 +1,1 @@
+export type TagType = 'success' | 'error' | 'warning' | 'info' | 'neutral';

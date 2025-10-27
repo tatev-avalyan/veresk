@@ -1,0 +1,130 @@
+.request-emergency-banner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--b-gap);
+
+  width: 100%;
+  padding: var(--b-padding);
+
+  background: {
+    color: var(--SurfaceVariant);
+    repeat: no-repeat;
+    position: bottom right;
+    size: auto 90%;
+  }
+  border-radius: var(--b-border-radius);
+
+  position: relative;
+  z-index: 0;
+  overflow: hidden;
+
+  @media (min-width: 768px) {
+    flex-direction: row;
+    align-items: center;
+    gap: var(--b-gap-m);
+
+    background-size: auto 70%;
+  }
+  @media (min-width: 1024px) {
+    background-size: auto 40%;
+  }
+  @media (min-width: 1280px) {
+    background-size: auto;
+  }
+}
+
+.request-emergency-banner__illustrations {
+  position: absolute;
+  z-index: -1;
+
+  bottom: -4px;
+  right: -286px;
+  
+  width: 397px;
+  height: 88px;
+  
+  pointer-events: none;
+  
+  @media (min-width: $sm) {
+    right: -206px;
+  }
+}
+.request-emergency-banner__illustration {
+  position: absolute;
+}
+.request-emergency-banner__illustration--firefighter {
+  width: 80px;
+  height: 88px;
+
+  top: 5px;
+  left: 16px;
+}
+.request-emergency-banner__illustration--lenta {
+  bottom: 0;
+  left: -84px;
+
+  transform: rotate(343deg);
+}
+
+.request-emergency-banner__text {
+  width: 100%;
+  max-width: 498px;
+
+  @include text-mini;
+  color: var(--OnSurfaceLabel);
+  
+  @media (min-width: 1024px) {
+    display: inline-block;
+  }
+
+  span {
+    color: var(--OnSurfaceBody);
+  }
+}
+.request-emergency-banner__phones {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  
+  @media (min-width: 1280px) {
+    gap: var(--b-gap-m);
+  }
+
+  li {
+    &:not(:last-child) {
+      margin-bottom: calc(var(--b-padding) / 2);
+    }
+  }
+}
+.request-emergency-banner__phone {
+  @include text-main;
+  text-decoration: none;
+  color: var(--Primary);
+
+  @media (min-width: 1024px) {
+    font-size: 14px;
+  }
+  @media (min-width: 1280px) {
+    font-size: 17px;
+  }
+}
+
+.request-emergency-banner__apps {
+  display: flex;
+  gap: var(--b-padding-m);
+
+  @media (min-width: 768px) {
+    gap: var(--b-padding);
+  }
+}
+.request-emergency-banner__app-icon {
+  width: 24px;
+  height: 24px;
+  color: var(--OnSurfaceTitle);
+
+  @media (min-width: 768px) {
+    width: 32px;
+    height: 32px;
+  }
+}

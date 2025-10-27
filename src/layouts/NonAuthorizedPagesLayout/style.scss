@@ -1,0 +1,27 @@
+.non-authorized-pages-layout__content {
+  max-width: 944px;
+  // margin: 0 auto 50px auto;
+  padding-inline: var(--b-padding);
+
+  @media (min-width: $md) {
+    padding-inline: calc(var(--b-padding-b) * 4);
+  }
+
+  @media (min-width: $lg) {
+    padding-inline: var(--b-padding-b);
+  }
+}
+
+.non-authorized-pages-layout img {
+  max-width: 944px;
+  max-height: 531px;
+}
+
+.non-authorized-pages-layout.layout {
+  flex-direction: row;
+  justify-content: center;
+
+  @media (max-width: $sm) {
+    flex-direction: column;
+  }
+}

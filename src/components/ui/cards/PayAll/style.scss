@@ -1,0 +1,39 @@
+.pay-all-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--b-gap);
+
+  width: 100%;
+  padding: var(--b-padding);
+  border-radius: var(--b-border-radius);
+  background-color: var(--SurfaceVariant);
+}
+
+.pay-all-card__content {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--b-gap);
+
+  width: 100%;
+}
+
+.pay-all-card__description {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.pay-all-card__ident-cols {
+  @include text-main;
+}
+
+.pay-all-card__status {
+  @include text-mini;
+  color: var(---OnSurfaceLabel);
+}
+
+.pay-all-card__cost {
+  flex-shrink: 0;
+  @include text-sub-main;
+}

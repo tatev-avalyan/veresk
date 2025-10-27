@@ -1,0 +1,12 @@
+{
+  "ru": {
+    "apps_text": "Приложение для iOS и Android",
+    "powered_by": "Работает на технологиях",
+    "copyright": "ООО «Научно-исследовательский центр «Системы управления»"
+  },
+  "en": {
+    "apps_text": "Application for iOS and Android",
+    "powered_by": "Powered by",
+    "copyright": "LLC \"Research Center \"Control Systems\""
+  }
+}

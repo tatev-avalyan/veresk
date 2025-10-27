@@ -1,0 +1,46 @@
+.others__content {
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+}
+
+.others__column {
+  flex-basis: calc(100% / 3);
+
+  padding: var(--b-padding);
+  margin-bottom: var(--b-margin);
+
+  @media screen and (min-width: 1280px) {
+    flex-basis: calc(100% / 4);
+  }
+}
+
+.others__content--table {
+  .others__column {
+    flex-basis: 100%;
+
+    @media screen and (min-width: 1280px) {
+      flex-basis: calc(100% / 2);
+    }
+  }
+}
+
+.others__notification-buttons {
+  display: flex;
+  gap: calc(var(--b-gap) / 2);
+}
+
+.others__table-point {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(var(--b-gap) / 2);
+}
+.others__table-point--incoming {
+  color: var(--Success);
+}
+.others__table-point--expense {
+  color: var(--c-error);
+}
+.others__table-point-icon {
+  margin: 0;
+}

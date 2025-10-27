@@ -1,0 +1,39 @@
+.breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+
+  margin-block-end: 20px;
+}
+
+.breadcrumbs__item {
+  display: flex;
+  align-items: center;
+
+  &:last-of-type {
+    .breadcrumbs__icon {
+      display: none;
+    }
+  }
+}
+
+.breadcrumbs__link {
+  @include text-micro;
+  color: var(--Label);
+  text-decoration: none;
+
+  transition: color 0.35s;
+
+  &:hover {
+    color: var(--Primary);
+  }
+}
+
+.breadcrumbs__link--disabled {
+  pointer-events: none;
+  cursor: default;
+}
+
+.breadcrumbs__icon {
+  margin-inline: 4px;
+  color: var(--IconLabel);
+}

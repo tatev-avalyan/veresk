@@ -1,0 +1,9 @@
+.up-button {
+  position: absolute;
+  bottom: 0;
+
+  max-width: fit-content;
+  padding-bottom: var(--b-margin);
+
+  pointer-events: all;
+}

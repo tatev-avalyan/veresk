@@ -1,0 +1,72 @@
+.receipts-list {
+  .list__items {
+    display: flex;
+    flex-direction: column;
+    gap: var(--b-gap);
+  }
+
+  .list__item {
+    padding: 0;
+    border-bottom: 0;
+  }
+}
+
+.receipts-list__item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--b-gap);
+
+  padding: var(--b-padding);
+  border: 1px solid var(--Border);
+  border-radius: var(--b-border-radius);
+}
+
+.receipts-list__header {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--b-gap);
+}
+.receipts-list__title-column {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.receipts-list__title {
+  @include text-sub-main;
+}
+.receipts-list__ident {
+  @include text-main;
+  color: var(--Additional);
+}
+.receipts-list__year {
+  @include text-main;
+  color: var(--Additional);
+}
+
+.receipts-list__body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.receipts-list__address {
+  @include text-mini;
+  color: var(--Additional);
+}
+.receipts-list__cost {
+  @include text-mini;
+  color: var(--Additional);
+}
+
+.receipts-list__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: var(--b-gap);
+}
+.receipts-list__cost-title {
+  @include text-main;
+
+  span {
+    @include text-sub-main;
+  }
+}

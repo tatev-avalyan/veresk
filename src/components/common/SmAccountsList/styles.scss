@@ -1,0 +1,42 @@
+// Список карточек
+.cards-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--b-gap);
+}
+
+.cards-list__item {
+  flex: 1 1 100%;
+  @media (min-width: $sm) {
+    flex: 0 1 calc(50% - var(--f-control-gap));
+  }
+}
+
+.profile-idents-popup .popup__body {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.profile-idents-popup__content {
+  @include text-sub-main;
+}
+
+// Модальное окно подтверждения удаления
+.modal-delete {
+  .modal__body p:not(:last-child) {
+    padding-block-end: var(--b-padding-block);
+  }
+  .modal__wrapper {
+    gap: calc(var(--b-gap) * 3);
+  }
+}
+
+.modal-delete-action {
+  display: flex;
+  justify-content: center;
+}
+
+.modal-delete-action__button {
+  width: 328px;
+}

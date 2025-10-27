@@ -1,0 +1,55 @@
+.sidebar {
+  position: sticky;
+  top: calc(var(--b-padding) + 60px);
+}
+
+.sidebar__header {
+  display: flex;
+  justify-content: center;
+  margin-bottom: var(--b-padding);
+}
+.sidebar__logo {
+  width: 32px;
+  height: 32px;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+}
+
+.sidebar__body {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--b-gap) * 2);
+
+  padding: 20px;
+
+  background-color: var(--SurfaceVariant2);
+  border-radius: var(--b-border-radius);
+}
+
+// Модальное окно заказа поверки
+.modal-order {
+  .modal__body p:not(:last-child) {
+    padding-block-end: var(--b-padding-block);
+  }
+
+  .modal__wrapper {
+    gap: calc(var(--b-gap) * 3);
+  }
+}
+
+.modal-order-action {
+  display: flex;
+  justify-content: center;
+}
+
+.modal-order-action__button {
+  width: 220px;
+}
+
+.button-cancel {
+  margin-right: 60px;
+}

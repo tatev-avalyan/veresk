@@ -1,0 +1,10 @@
+{
+  "ru": {
+    "profile": "Профиль",
+    "logout": "Выйти"
+  },
+  "en": {
+    "profile": "Profile",
+    "logout": "Log out"
+  }
+}

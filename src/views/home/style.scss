@@ -1,0 +1,72 @@
+.home-view__header {
+  display: none;
+  padding-block: 0;
+
+  @media (min-width: 768px) {
+    display: block;
+    padding-block: 0 calc(var(--b-padding-m) * 2);
+  }
+
+  @media (min-width: 1280px) {
+    padding-block: calc(var(--b-padding-m) * 2);
+  }
+}
+.home-view__title {
+  @include text-h0;
+}
+
+// Blocks
+
+.home-view__sideinfo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--b-gap-m);
+  margin-bottom: var(--b-padding-m);
+
+  @media (min-width: 1024px) {
+    display: none;
+  }
+}
+.home-view__sideinfo-row {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: var(--b-gap);
+
+  @media (min-width: 1024px) {
+    gap: calc(var(--b-gap) / 2);
+  }
+}
+.home-view__sideinfo-item {
+  width: 100%;
+}
+
+.home-view__banners {
+  margin-bottom: calc(var(--b-padding) / 2);
+
+  @media (min-width: 768px) {
+    margin-bottom: var(--b-padding-m);
+  }
+  @media (min-width: 1024px) {
+    margin-bottom: calc(var(--b-padding-m) * 2);
+  }
+}
+
+.home-view__emergency-works, 
+.home-view__articles {
+  margin-bottom: calc(var(--b-padding) / 2);
+
+  @media (min-width: 768px) {
+    margin-bottom: calc(var(--b-padding-m) * 2);
+  }
+}
+
+.news-detail-view__article {
+  margin-bottom: var(--b-padding-m);
+}
+.news-detail-view__more {
+  margin-bottom: 0;
+
+  @media (min-width: 768px) {
+    margin-bottom: calc(var(--b-padding-m) * 2);
+  }
+}

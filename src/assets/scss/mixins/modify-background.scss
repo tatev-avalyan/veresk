@@ -1,0 +1,9 @@
+@mixin modify-background ($color, $percent: 50%) {
+  &:hover:not(:disabled) {
+    background-color: color-mix(in srgb, $color $percent, white);
+  }
+  
+  &:active {
+    background-color: color-mix(in srgb, $color $percent, black);
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "ru": {
+    "warning": "Квитанции с таким адресом и/или номером лицевого счета не найдены",
+    "card": {
+      "title": "Квитанция за {0}",
+      "ident_number": "№ {0}",
+      "cost": "Начислено: {0} ₽",
+      "total_cost": "К оплате: <br><strong>{0} ₽</strong>",
+      "download_title": "Скачать квитанцию"
+    },
+    "file_name": "Квитанция за {0} {1} по лицевому счету {2}",
+    "no_data_title": "Нет данных",
+    "receipt_error": "При скачивании квитанции произошла ошибка"
+
+  },
+  "en": {
+    "warning": "No receipts with this address and/or personal account number were found",
+    "card": {
+      "title": "Receipt for {0}",
+      "ident_number": "# {0}",
+      "cost": "Accrued: {0} ₽",
+      "total_cost": "To pay: <br><strong>{0} ₽</strong>",
+      "download_title": "Download file"
+    },
+    "file_name": "Receipt for {0} {1} for personal account {2}",
+    "no_data_title": "No data",
+    "receipt_error": "An error occurred while downloading the receipt"
+
+  }
+}

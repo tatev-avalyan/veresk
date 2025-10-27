@@ -1,0 +1,54 @@
+.sm-text-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+
+  padding: 0;
+
+  background: none;
+  border: none;
+
+  @include text-main;
+
+  cursor: pointer;
+  transition: color 0.3s;
+
+  &:hover:not(:disabled) {
+    transition: color 0.15s;
+  }
+}
+
+$types: (
+  'primary': 'Primary', 
+  'secondary': 'Secondary', 
+  'success': 'Success', 
+  'error': 'Error', 
+  'warning': 'Warning', 
+  'info': 'Info'
+);
+
+@each $key, $type in $types {
+  .sm-text-button--#{$key} {
+    color: var(--#{$type});
+
+    &:hover:not(.sm-text-button--loading),
+    &:hover:not(:disabled) {
+      color: var(--#{$type}Hover);
+    }
+
+    &:active:not(.sm-text-button--loading) {
+      color: var(--#{$type}Press);
+    }
+  }
+}
+
+.sm-text-button--disabled {
+  cursor: default;
+
+  color: var(--Disabled);
+
+  &:hover:not(.sm-text-button--loading) {
+    color: var(--Disabled);
+  }
+}

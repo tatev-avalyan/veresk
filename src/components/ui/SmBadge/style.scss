@@ -1,0 +1,38 @@
+.badge {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  // min-width: none;
+  background-color: var(--Error);
+  border: {
+    width: 2px;
+    style: solid;
+    color: var(--Background);
+  }
+  color: var(--OnError);
+}
+
+.badge--small {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+}
+
+.badge--middle {
+  min-width: 20px;
+  height: 20px;
+  padding-inline: 4px;
+  border-radius: 12px;
+
+  @include text-btn-mini;
+}
+
+.badge--big {
+  min-width: 28px;
+  height: 28px;
+  padding-inline: 4px;
+  border-radius: 39px;
+
+  @include text-btn-main;
+}

@@ -1,0 +1,28 @@
+{
+  "ru": {
+    "news_title": "Новости",
+    "announcements_title": "Уведомления",
+    "no_news": "Нет новостей",
+    "no_announcements": "Нет уведомлений",
+    "breadcrumbs": {
+      "home": "Главная",
+      "all_news": "Все новости",
+      "all_annoucements": "Все уведомления"
+    },
+    "more_news": "Еще события",
+    "welcome": "Добро пожаловать, {0}"
+  },
+  "en": {
+    "news_title": "News",
+    "announcements_title": "Notifications",
+    "no_news": "No news",
+    "no_announcements": "No announcements",
+    "breadcrumbs": {
+      "home": "Home",
+      "all_news": "All news",
+      "all_annoucements": "All notifications"
+    },
+    "more_news": "More news",
+    "welcome": "Welcome, {0}"
+  }
+}

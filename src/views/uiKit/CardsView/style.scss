@@ -1,0 +1,20 @@
+.cards {
+  column-count: 2;
+  
+  @media screen and (min-width: 1280px) {
+    column-count: 3;
+  }
+}
+
+.cards__column-wrap {
+  display: inline-block;
+  width: 100%;
+}
+
+.cards__column {
+  display: flex;
+  flex-direction: column;
+  gap: var(--b-gap);
+
+  padding: var(--b-padding);
+}

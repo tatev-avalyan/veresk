@@ -1,0 +1,25 @@
+.sm-icon-button {
+  display: inline-flex;
+  padding: 0;
+  background: none;
+  border: none;
+  width: auto;
+  height: auto;
+  cursor: pointer;
+
+  &:not(:disabled) {
+    color: var(--Icon);
+  }
+  
+  &:focus-visible {
+    outline: none;
+  }
+}
+
+.sm-icon-button:disabled {
+  color: var(--IconDisable);
+}
+
+.sm-icon-button .icon {
+  margin-bottom: 0;
+}

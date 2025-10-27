@@ -1,0 +1,83 @@
+.notification {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: calc(var(--b-gap) / 2);
+
+  width: 100%;
+  padding: var(--b-padding);
+
+  background: var(--SurfaceVariant);
+  box-shadow: 0px 8px 25px 0px rgba(20, 19, 19, 0.7);
+  border-radius: var(--b-border-radius);
+
+  transition: all 0.15s ease-in-out;
+}
+
+$types: (
+  'primary': 'Primary', 
+  'secondary': 'Secondary', 
+  'success': 'Success', 
+  'error': 'Error', 
+  'warning': 'Warning', 
+  'info': 'Info'
+);
+
+@each $key, $type in $types {
+  .notification--#{$key} {
+    .notification__icon {
+      color: var(--#{$type});
+    }
+  }
+}
+
+.notification__body {
+  display: flex;
+  align-items: flex-start;
+  gap: calc(var(--b-gap) / 2);
+  align-self: stretch;
+}
+
+.notification__icon-column {
+  flex-shrink: 0;
+}
+
+.notification__message {
+  flex-grow: 1;
+
+  @include text-mini;
+}
+
+.notification__close-column {
+  flex-shrink: 0;
+}
+
+.notification__icon-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 16px;
+  height: 16px;
+}
+
+.notification__close {
+  cursor: pointer;
+  transition: var(--all-transition);
+}
+
+@keyframes notification-fade-in {
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes notification-fade-out {
+  from {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+  }
+}

@@ -1,0 +1,54 @@
+.alert {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--b-gap) / 2);
+
+  padding: var(--b-padding);
+
+  border: {
+    width: 1px;
+    style: solid;
+    radius: var(--b-border-radius);
+  }
+}
+
+$types: (
+  'primary': 'Primary', 
+  'secondary': 'Secondary', 
+  'success': 'Success', 
+  'error': 'Error', 
+  'warning': 'Warning', 
+  'info': 'Info'
+);
+
+@each $key, $type in $types {
+  .alert--#{$key} {
+    border-color: var(--Stroke#{$type});
+    background-color: var(--BG#{$type});
+
+    .alert__icon {
+      color: var(--#{$type});
+    }
+
+    .alert__footer {
+      color: var(--#{$type});
+    }
+  }
+}
+
+.alert__header {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: calc(var(--b-gap) / 2);
+
+  @include text-sub-main;
+}
+
+.alert__icon {
+  flex-shrink: 0;
+}
+
+.alert__body {
+  color: var(--OnSurfaceBody);
+  margin: 0;
+}

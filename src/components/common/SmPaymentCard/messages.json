@@ -1,0 +1,16 @@
+{
+  "ru": {
+    "pending_payment": "Ожидают оплаты",
+    "pay_all": "Оплатить все",
+    "idents": "нет лицевых счетов | {n} лицевой счет | {n} лицевых счета | {n} лицевых счетов",
+    "includes_comission": "В сумму оплаты включена комиссия {0} ₽",
+    "add_personal_account": "Подключить"
+  },
+  "en": {
+    "pending_payment": "Awaiting payment",
+    "pay_all": "Pay all",
+    "idents": "no idents | {n} ident | {n} idents",
+    "includes_comission": "The payment amount includes a commission of {0} ₽",
+    "add_personal_account": "Add"
+  }
+}

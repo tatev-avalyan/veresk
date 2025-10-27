@@ -1,0 +1,17 @@
+.buttons__grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: var(--b-gap);
+}
+
+.buttons__cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--b-gap);
+}
+
+.buttons__pin-finger {
+  color: var(--Body);
+}

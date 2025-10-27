@@ -1,0 +1,240 @@
+.history-custom-table {
+  .table__body {
+    .table__row {
+      &:hover,
+      &:focus-visible {
+        background-color: rgba(var(--PrimaryRGB), 0.35);
+        transition: background-color 0.15s;
+      }
+
+      &:focus-visible {
+        outline: none;
+      }
+
+      &:nth-child(odd) {
+        background-color: rgba(var(--PrimaryRGB), 0.05);
+        &:hover,
+        &:focus-visible {
+          background-color: rgba(var(--PrimaryRGB), 0.35);
+          transition: background-color 0.15s;
+        }
+      }
+
+      &:first-child .table__cell {
+        padding-top: var(--b-padding-block);
+      }
+    }
+  }
+
+  .table__cell {
+    padding-inline: var(--b-padding-inline);
+    border-bottom: none;
+  }
+}
+
+.meters-modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.meters-modal-footer {
+  display: flex;
+  justify-content: center;
+}
+
+.meters-modal-send-btn {
+  width: min(100%, 358px);
+}
+
+.meters-view {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+
+  @media (min-width: $sm) {
+    gap: 48px;
+  }
+
+  & p {
+    @include text-main;
+    color: var(--OnSurfaceBody);
+  }
+
+  & h2 {
+    @include text-h0;
+    color: var(--OnSurfaceTitle);
+
+    @media (min-width: $md) {
+      margin-top: 48px;
+    }
+  }
+
+  & h3 {
+    @include text-h1;
+    color: var(--Title);
+  }
+
+  & .meters-view__meters-block-head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 24px;
+  }
+
+  & .meters-view__meters-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+
+    @media (min-width: $sm) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  & .meters-view__meter-alert {
+    padding: 16px;
+    margin-top: 32px;
+    border-radius: 16px;
+    background-color: var(--SurfaceVariant);
+
+    @media (min-width: $sm) {
+      margin-top: 48px;
+    }
+  }
+
+  & .meters-view__meter-alert-header {
+    font-weight: 400;
+    margin-bottom: 4px;
+
+    @media (min-width: $sm) {
+      @include text-main;
+      font-weight: 500;
+    }
+  }
+
+  & .meters-view__meter-alert-description {
+    color: var(--OnSurfaceAdditional);
+    margin-bottom: 8px;
+  }
+
+  & .meters-view__go-to-profile-btn {
+    & > a {
+      text-decoration: none;
+      color: inherit;
+    }
+  }
+}
+
+.meters-info {
+  @mixin meters-info-block {
+    margin-bottom: 24px;
+
+    @media (min-width: $sm) {
+      margin-bottom: 48px;
+    }
+  }
+
+  display: flex;
+  flex-direction: column;
+
+  & .meters-info > p {
+    @include meters-info-block;
+  }
+
+  & .meters-info__header {
+    @include meters-info-block;
+    margin-top: 0;
+  }
+
+  & .meters-info__sub-header {
+    margin-bottom: 8px;
+
+    @media (min-width: $sm) {
+      margin-bottom: 24px;
+    }
+  }
+
+  & .meters-info__frequent-questions {
+    @include meters-info-block;
+  }
+
+  & .meters-info__order-meter-verification-btn {
+    @include meters-info-block;
+    width: min(464px, 100%);
+  }
+}
+
+.meter-info {
+  & .meter-info__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding-bottom: 16px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid var(--Border);
+
+    @media (min-width: $sm) {
+      margin-bottom: 48px;
+    }
+  }
+
+  & .meter-info__alert {
+    margin-bottom: 16px;
+
+    @media (min-width: $sm) {
+      margin-bottom: 24px;
+    }
+  }
+
+  & .meter-info__form {
+    width: min(464px, 100%);
+  }
+
+  & .meter-info__form-fields {
+    margin-bottom: 32px;
+
+    @media (min-width: $sm) {
+      margin-bottom: 48px;
+    }
+  }
+
+  & .meter-info__form-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    @media (min-width: $sm) {
+      gap: 24px;
+    }
+  }
+
+  & .meter-info__stat-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    color: var(--Primary);
+    text-decoration: none;
+    transition: color 0.3s;
+
+    &:hover {
+      opacity: 0.8;
+    }
+
+    & > svg {
+      color: inherit;
+    }
+  }
+}
+
+.meters-history-no-data-wrapper .page-block-row {
+  margin-block-end: calc(var(--b-margin-block) * 3);
+}
+
+.meters-history-no-data__link {
+  color: var(--Primary);
+  text-decoration: none;
+}

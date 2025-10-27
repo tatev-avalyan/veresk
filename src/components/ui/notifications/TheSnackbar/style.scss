@@ -1,0 +1,43 @@
+.snackbar {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: calc(var(--b-gap) / 4);
+
+  width: 100%;
+  padding-inline: var(--b-padding);
+  padding-block: calc(var(--b-padding) - 2px);
+
+  border-radius: calc(var(--b-border-radius) / 4);
+  background-color: var(--SurfaceInverse);
+  box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.3),
+    0px 4px 8px 3px rgba(0, 0, 0, 0.15);
+}
+.snackbar--vertical {
+  flex-direction: column;
+  gap: calc(var(--b-gap) - 2px);
+}
+
+.snackbar__message {
+  flex-grow: 1;
+
+  @include text-mini;
+  color: var(--OnSurfaceBodyInverse);
+}
+
+.snackbar__controls {
+  flex-shrink: 0;
+
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: calc(var(--b-gap) / 2 * 3);
+}
+
+.snackbar__action {
+}
+
+.snackbar__icon {
+  color: var(--OnSurfaceBodyInverse);
+  cursor: pointer;
+}

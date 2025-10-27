@@ -1,0 +1,40 @@
+{
+  "ru": {
+    "add_personal_account": "Подключить лицевой счет",
+    "adding_a_personal_account": "Добавление лицевого счета",
+    "personal_account_number": "Номер лицевого счета",
+    "add_ident_city": "Город",
+    "add_ident_management_company": "Управляющая организация",
+    "add_ident_bill_sum": "Сумма в любой из квитанций",
+    "add_ident_bill_sum_hint": "за последние 3 месяца",
+    "access_code_from_bill": "Код доступа из квитанции",
+    "code_from_bill_message": "Введите код c последней квитанции",
+    "six_digits_code_from_bill_message": "Введите первые шесть цифр кода доступа из квитанции",
+    "adding_a_personal_account_hint": "Номер лицевого счета расположен на квитанции, которую ежемесячно присылает вам управляющая компания",
+    "add_button": "Добавить",
+    "personal_account": "Лицевой счет",
+    "successfully_added": "успешно подключен",
+    "personal_account_not_found": "Лицевой счет не найден",
+    "personal_account_already_added": "Лицевой счет уже привязан к аккаунту",
+    "error": "Ошибка"
+  },
+  "en": {
+    "add_personal_account": "Add personal account",
+    "adding_a_personal_account": "Adding a personal account",
+    "personal_account_number": "Personal account number",
+    "add_ident_city": "City",
+    "add_ident_management_company": "Management company",
+    "add_ident_bill_sum": "Amount from any bill",
+    "add_ident_bill_sum_hint": "for the last 3 months",
+    "access_code_from_bill": "Access code from bill",
+    "code_from_bill_message": "Enter the code from your last bill",
+    "six_digits_code_from_bill_message": "Enter the first six digits of the access code from your bill",
+    "adding_a_personal_account_hint": "Your personal account number is located on the receipt that the management company sends you monthly",
+    "add_button": "Add",
+    "personal_account": "Personal account",
+    "successfully_added": "successfully added",
+    "personal_account_not_found": "Personal account not found",
+    "personal_account_already_added": "Personal account is already added to the account",
+    "error": "Error"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "ru": {
+    "delete_personal_accounts": "Удалить лицевые счета",
+    "personal_accounts_deleting": "Удаление лицевых счетов",
+    "delete_personal_accounts_warning": "После удаления, вы не сможете просматривать и оплачивать лицевые счета. Чтобы снова оплачивать лицевые счета, их нужно будет добавить.",
+    "selected": "Выделено"
+  },
+  "en": { 
+    "delete_personal_accounts": "Delete personal accounts",
+    "personal_accounts_deleting": "Personal accounts deleting",
+    "delete_personal_accounts_warning": "After deletion, you will not be able to view and pay personal bills. To pay personal bills again, you will need to add them.",
+    "selected": "Selected"
+  }
+}

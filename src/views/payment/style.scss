@@ -1,0 +1,265 @@
+.payment-view {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+
+  & h2 {
+    @include text-h0;
+    color: var(--Title);
+
+    @media (min-width: $md) {
+      margin-top: 48px;
+    }
+  }
+
+  & h3 {
+    @include text-h1;
+    color: var(--Title);
+  }
+
+  & .payment-view__section {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  @mixin accounts-grid() {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+
+    @media (min-width: $sm) {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    @media (min-width: $md) {
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width: $lg) {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  & .payment-view__select-wrapper,
+  & .payment-view__accounts {
+    @include accounts-grid;
+  }
+
+  & .payment-view__links {
+    display: grid;
+    grid-template-columns: repeat(2, 87px);
+    gap: 16px;
+
+    @media (min-width: $sm) {
+      grid-template-columns: repeat(2, 120px);
+      gap: 24px;
+    }
+  }
+
+  & .payment-view__link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+
+    &:hover .payment-view__link-icon {
+      background-color: var(--SecondaryHover);
+    }
+  }
+
+  & .payment-view__link-icon {
+    flex-shrink: 0;
+    display: flex;
+    padding: 8px;
+    margin-bottom: 8px;
+    border-radius: 12px;
+    background-color: var(--Secondary);
+    color: var(--OnSecondary);
+    transition: background-color 0.3s;
+  }
+
+  & .payment-view__link-text {
+    text-align: center;
+  }
+
+  & .payment-view__no-accounts-button {
+    @media (min-width: $sm) {
+      margin-top: 48px;
+    }
+  }
+
+  .payment-view__no-filtered-accounts-block {
+    @media (min-width: $sm) {
+      margin-top: 48px;
+    }
+  }
+
+  .payment-view__no-accounts-button--no-data {
+    max-width: 328px;
+  }
+}
+.history-custom-table {
+  .table__body {
+    .table__row {
+      &:hover,
+      &:focus-visible {
+        background-color: rgba(var(--PrimaryRGB), 0.35);
+        transition: background-color 0.15s;
+      }
+
+      &:focus-visible {
+        outline: none;
+      }
+
+      &:nth-child(odd) {
+        background-color: rgba(var(--PrimaryRGB), 0.05);
+        &:hover,
+        &:focus-visible {
+          background-color: rgba(var(--PrimaryRGB), 0.35);
+          transition: background-color 0.15s;
+        }
+      }
+
+      &:first-child .table__cell {
+        padding-top: var(--b-padding-block);
+      }
+    }
+  }
+
+  .table__cell {
+    padding-inline: var(--b-padding-inline);
+    border-bottom: none;
+  }
+}
+
+.payment-history-no-data {
+  margin-block-start: var(--b-margin);
+}
+
+.payment-history-no-data__link {
+  color: var(--Primary);
+  text-decoration: none;
+}
+
+.payment-of-personal-account,
+.payment_of_all_personal_accounts {
+  & p {
+    @include text-main;
+    color: var(--OnSurfaceBody);
+  }
+
+  & h2 {
+    @include text-h0;
+    color: var(--OnSurfaceTitle);
+  }
+
+  & h3 {
+    @include text-h1;
+    color: var(--Title);
+  }
+
+  & .payment-of-personal-account__header,
+  & .payment_of_all_personal_accounts__header {
+    margin-bottom: 24px;
+
+    @media (min-width: $sm) {
+      margin-bottom: 48px;
+    }
+  }
+
+  & .payment-of-personal-account__paymen-info,
+  & .payment_of_all_personal_accounts__paymen-info {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: min(432px, 100%);
+    margin-bottom: 32px;
+
+    @media (min-width: $sm) {
+      gap: 24px;
+      margin-bottom: 48px;
+    }
+  }
+
+  & .payment-of-personal-account__link,
+  & .payment_of_all_personal_accounts__link {
+    color: var(--Primary);
+    text-decoration: none;
+
+    &:hover {
+      opacity: 0.8;
+    }
+  }
+
+  & .payment-of-personal-account__go-to-profile-btn,
+  & .payment_of_all_personal_accounts__go-to-profile-btn {
+    & > a {
+      text-decoration: none;
+      color: inherit;
+    }
+  }
+}
+// Invoices
+
+.invoices-view {
+  position: relative;
+}
+
+.invoices-view__header {
+  display: block !important;
+
+  position: sticky;
+  top: 64px;
+  z-index: 2;
+
+  margin-inline: calc(var(--b-padding) * -1);
+  padding-inline: var(--b-padding);
+  padding-bottom: var(--b-padding);
+
+  background-color: var(--Background);
+
+  @media (min-width: $sm) {
+    position: static;
+
+    margin-inline: 0;
+    padding-inline: 0;
+    // padding-block: 0 calc(var(--b-padding-m) * 2);
+    padding-block: 0;
+
+    background: none;
+  }
+
+  @media (min-width: $lg) {
+    padding-block: calc(var(--b-padding-m) * 2);
+  }
+}
+
+.invoices-view__filter,
+.payment-history__filter {
+  display: flex;
+  gap: var(--b-gap);
+  flex-wrap: wrap;
+
+  margin-bottom: var(--b-padding-m);
+
+  @media (min-width: $sm) {
+    flex-wrap: nowrap;
+  }
+}
+
+.invoices-view__dropdown-footer,
+.payment-history__dropdown-footer {
+  display: flex;
+  justify-content: center;
+
+  padding: var(--b-padding);
+
+  border-top: 1px solid var(--Border);
+}
+
+.history-custom-table__file-icon {
+  cursor: pointer;
+}

@@ -1,0 +1,45 @@
+.uikit__title {
+  @include text-h1;
+  color: var(--c-text-body);
+  margin-bottom: var(--b-margin);
+}
+
+.uikit__subtitle {
+  @include text-h2;
+  color: var(--c-text-body);
+  margin-bottom: var(--b-padding);
+}
+
+.uikit__prop {
+  code {
+    display: inline-block;
+    padding: 3px 5px;
+    background-color: var(--Surface);
+    border-radius: 6px;
+  }
+}
+
+.uikit__prop--center {
+  text-align: center;
+}
+
+.uikit__code {
+  border-radius: 6px;
+  padding: 3px 5px;
+  background-color: var(--Surface);
+  border-radius: 6px;
+
+  overflow: auto;
+}
+
+.uikit__grid {
+  display: flex;
+  gap: 16px;
+}
+
+.uikit__cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}

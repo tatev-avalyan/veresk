@@ -1,0 +1,126 @@
+.rounded-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 64px;
+  height: 64px;
+  padding: 0;
+
+  border: {
+    width: 1px;
+    style: solid;
+    radius: 50%;
+  }
+
+  // @include text-btn-main;
+  font-family: Montserrat;
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 44px;
+  letter-spacing: 0px;
+
+  cursor: pointer;
+  transition: background-color 0.3s, border-color 0.3s;
+
+  &:hover:not(:disabled) {
+    transition: background-color 0.15s, border-color 0.15s;
+  }
+}
+
+.rounded-button--primary {
+  background-color: var(--Primary);
+  border-color: var(--Primary);
+  color: var(--OnPrimary);
+
+  &:hover:not(.rounded-button--loading),
+  &:hover:not(:disabled) {
+    background-color: var(--Primary-hover);
+    border-color: var(--Primary-hover);
+  }
+
+  &:active:not(.rounded-button--loading) {
+    background-color: transparent;
+    border-color: var(--Primary);
+    color: var(--Primary);
+  }
+}
+
+.rounded-button--secondary {
+  background-color: var(--Secondary);
+  border-color: var(--Secondary);
+  color: var(--OnSecondary);
+
+  &:hover:not(.rounded-button--loading),
+  &:hover:not(:disabled) {
+    background-color: var(--SecondaryHover);
+    border-color: var(--SecondaryHover);
+  }
+
+  &:active:not(.rounded-button--loading) {
+    background-color: transparent;
+    border-color: var(--SecondaryPress);
+  }
+}
+
+.rounded-button--error {
+  background-color: var(--Error);
+  border-color: var(--Error);
+  color: var(--OnError);
+
+  &:hover:not(.rounded-button--loading),
+  &:hover:not(:disabled) {
+    background-color: var(--ErrorHover);
+    border-color: var(--ErrorHover);
+  }
+
+  &:active:not(.rounded-button--loading) {
+    background-color: transparent;
+    border-color: var(--Error);
+    color: var(--Error);
+  }
+}
+
+.rounded-button--text {
+  background-color: transparent;
+  border-color: transparent;
+  color: var(--Primary);
+
+  &:hover:not(.rounded-button--loading),
+  &:hover:not(:disabled) {
+    color: var(--Primary);
+  }
+
+  &:active:not(.rounded-button--loading) {
+    color: var(--Primary);
+  }
+
+  &:disabled:not(.rounded-button--loading) {
+    color: var(--SecondaryDisable);
+  }
+}
+
+.rounded-button--loading {
+  cursor: default;
+}
+
+.rounded-button--disabled {
+  cursor: default;
+
+  background-color: var(--PrimaryDisable);
+  border-color: var(--PrimaryDisable);
+  color: var(--OnPrimaryDisable);
+
+  &:hover:not(.rounded-button--loading) {
+    background-color: var(--PrimaryDisable);
+    border-color: var(--PrimaryDisable);
+    color: var(--OnPrimaryDisable);
+  }
+}
+
+.rounded-button__loading {
+  @include circle-animation(0.8s);
+
+  width: 24px;
+  height: 24px;
+}

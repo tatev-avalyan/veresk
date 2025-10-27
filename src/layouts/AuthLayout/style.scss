@@ -1,0 +1,51 @@
+.layout--auth {
+  position: relative;
+  z-index: 1;
+}
+
+.auth-layout__background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  z-index: -1;
+
+  display: flex;
+  align-items: flex-end;
+
+  .theme-light & {
+    display: none;
+  }
+}
+
+.cls-1 {
+  fill: var(--Background);
+}
+
+.cls-1, .cls-2 {
+  stroke-width: 0px;
+}
+
+.cls-2, .cls-3, .cls-4 {
+  fill: none;
+}
+
+.cls-3 {
+  stroke-width: 15.4261px;
+}
+
+.cls-3, .cls-4 {
+  stroke: var(--SurfaceVariant);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.cls-5 {
+  clip-path: url(#clippath);
+}
+
+.cls-4 {
+  stroke-width: 14.4051px;
+}

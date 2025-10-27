@@ -1,0 +1,27 @@
+{
+  "ru": {
+    "title": "Необходимо поверить прибор учета",
+    "title_modal": "Истек межпроверочный интервал",
+    "message": "Истек межпроверочный интервал у прибора учета \"{0}\" по адресу {1}",
+    "ident": "ЛС № {0}",
+    "meter_number": "ПУ № {0}",
+    "cancel": "Отмена",
+    "buttons": {
+      "cancel": "Отмена",
+      "confirm": "Заказать поверку"
+    },
+    "verification_info": "Прибор учета считается вышедшим из строя, по нему невозможно передавать показания. Срочно закажите поверку счетчика, или передайте нам Акт поверки, если поверка была недавно проведена"
+  },
+  "en": {
+    "title": "You need to check the meter",
+    "title_modal": "The check interval has expired",
+    "message": "The check interval has expired at the \"{0}\" supply meter at the address {1}",
+    "ident": "Ident # {0}",
+    "meter_number": "Meter # {0}",
+    "buttons": {
+      "cancel": "Cancel",
+      "confirm": "Confirm"
+    },
+    "verification_info": "The meter is considered to be out of order and it is impossible to transmit readings through it. Urgently order the meter verification, or give us the Verification Certificate if the verification was recently carried out"
+  }
+}

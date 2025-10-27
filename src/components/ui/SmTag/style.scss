@@ -1,0 +1,34 @@
+.label {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+
+  padding-inline: 8px;
+  padding-block: 4px;
+
+  border: {
+    width: 1px;
+    style: solid;
+    radius: 50px;
+  }
+
+  @include text-mini;
+}
+
+$types: (
+  'primary': 'Primary', 
+  'secondary': 'Secondary', 
+  'success': 'Success', 
+  'error': 'Error', 
+  'warning': 'Warning', 
+  'info': 'Info'
+);
+
+@each $key, $type in $types {
+  .label--#{$key} {
+    background-color: var(--BG#{$type});
+    border-color: var(--Stroke#{$type});
+    color: var(--#{$type});
+    text-align: center;
+  }
+}

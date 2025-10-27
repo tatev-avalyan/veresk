@@ -1,0 +1,12 @@
+{
+  "ru": {
+    "buttons": {
+      "create_request": "Создать заявку"
+    }
+  },
+  "en": {
+    "buttons": {
+      "create_request": "Create a request"
+    }
+  }
+}

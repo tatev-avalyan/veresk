@@ -1,0 +1,87 @@
+.payment-notification-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  gap: var(--b-gap);
+
+  padding: var(--b-padding);
+
+  border-radius: 24px;
+  background: radial-gradient(
+      88.76% 73.42% at 50% 50%,
+      rgba(53, 27, 3, 0) 0%,
+      rgba(224, 224, 224, 0.06) 81.77%,
+      rgba(53, 27, 3, 0.2) 100%
+    ),
+    var(--SurfaceVariant);
+}
+
+.payment-notification-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  align-self: stretch;
+  gap: var(--b-gap);
+
+  position: relative;
+}
+.payment-notification-card__cost {
+  flex-shrink: 0;
+
+  display: inline-block;
+  width: 100%;
+
+  padding-inline: 8px;
+  padding-block: 6px;
+
+  border-radius: calc(var(--b-border-radius) / 2);
+  background-color: rgba(var(--AccentRGB), 0.25);
+
+  @include text-h2;
+
+  @media (min-width: 1024px) {
+    width: auto;
+  }
+}
+.payment-notification-card__icon {
+  display: none;
+  flex-shrink: 0;
+
+  position: absolute;
+  top: 0;
+  right: 0;
+
+  width: 48px;
+  height: 48px;
+
+  opacity: 0.1;
+  pointer-events: none;
+
+  color: var(--Accent);
+
+  @media (min-width: 1024px) {
+    display: block;
+  }
+}
+
+.payment-notification-card__body {
+}
+.payment-notification-card__count {
+  @include text-main;
+  margin-bottom: 0;
+
+  @media (min-width: 1024px) {
+    margin-bottom: calc(var(--b-gap) / 2);
+  }
+}
+.payment-notification-card__title {
+  display: none;
+
+  @include text-main;
+  color: var(--OnSurfaceBody);
+
+  @media (min-width: 1024px) {
+    display: inline;
+  }
+}

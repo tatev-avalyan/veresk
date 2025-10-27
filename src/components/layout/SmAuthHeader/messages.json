@@ -1,0 +1,15 @@
+{
+  "ru": {
+    "have_not_account": "Еще нет аккаунта?",
+    "have_account_already": "Уже есть аккаунт?",
+    "register": "Зарегистрироваться",
+    "login": "Войти"
+  },
+
+  "en": {
+    "have_not_account": "No account yet?",
+    "have_account_already": "Already have an account?",
+    "register": "Register",
+    "login": "Login"
+  }
+}

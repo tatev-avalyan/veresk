@@ -1,0 +1,9 @@
+.test-popup .popup__body {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.test-popup__content {
+  @include text-sub-main;
+}

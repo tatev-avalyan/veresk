@@ -1,0 +1,7 @@
+.page-header {
+  margin-bottom: calc(var(--b-gap) * 3);
+}
+
+.page-header__title {
+  @include text-h0();
+}

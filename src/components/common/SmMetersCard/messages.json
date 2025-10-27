@@ -1,0 +1,10 @@
+{
+  "ru": {
+    "meters": "нет приборов учета | {n} прибор учета | {n} прибора учета | {n} приборов учета",
+    "pending": "Требуют передачи показаний"
+  },
+  "en": {
+    "meters": "no meters | {n} meter | {n} meters",
+    "pending": "Requires transfer of readings"
+  }
+}

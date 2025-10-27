@@ -1,0 +1,22 @@
+{
+  "ru": {
+    "label_reason": "Причина переоткрытия",
+    "buttons": {
+      "cancel": "Отмена",
+      "confirm": "Подтвердить"
+    },
+    "errors": {
+      "describe_reason": "Опишите причину переоткрытия заявки"
+    }
+  },
+  "en": {
+    "label_reason": "Reason for re-opening",
+    "buttons": {
+      "cancel": "Cancel",
+      "confirm": "Confirm"
+    },
+    "errors": {
+      "describe_reason": "Describe the reason for re-opening the request"
+    }
+  }
+}

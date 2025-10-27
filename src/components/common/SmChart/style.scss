@@ -1,0 +1,33 @@
+.apexcharts-tooltip {
+  border: none !important;
+  background: var(--Surface) !important;
+
+  border-radius: var(--b-border-radius);
+  color: var(--OnSurfaceTitle) !important;
+}
+
+.apexcharts-tooltip-title {
+  background: var(--Surface) !important;
+
+  color: var(--OnSurfaceAdditional);
+  border-bottom: 1px solid var(--Border) !important;
+
+  padding: 8px 24px !important;
+}
+
+.apexcharts-tooltip-series-group {
+  background: var(--Surface) !important;
+
+  padding: 2px 24px 16px 24px !important;
+}
+
+.apexcharts-tooltip-marker {
+  width: 16px !important;
+  height: 16px !important;
+  background-color: var(--OnAccent) !important;
+  border: 4px solid var(--Accent);
+}
+
+.apexcharts-tooltip-text-y-value {
+  font-weight: 400;
+}

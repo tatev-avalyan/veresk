@@ -1,0 +1,41 @@
+.radiobutton {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--f-control-gap);
+
+  color: var(--ElmEnable);
+
+  &:hover:not(.radiobutton--disabled) {
+    color: var(--ElmHover);
+  }
+
+  &:active:not(.radiobutton--disabled) {
+    color: var(--Elm60);
+  }
+}
+
+.radiobutton--big {
+  .radiobutton__label {
+    @include text-h2;
+  }
+}
+
+.radiobutton--disabled {
+  color: var(--ElmDisable);
+}
+
+.radiobutton__control {
+  margin-bottom: 0;
+
+  cursor: pointer;
+
+  &:focus {
+    outline: none;
+  }
+}
+
+.radiobutton__label {
+  @include text-main;
+
+  cursor: pointer;
+}

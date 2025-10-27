@@ -1,0 +1,43 @@
+// @import '@/assets/scss/modules/color-variables';
+
+:root {
+  // Block ---------------------------------------------------------------------
+
+  --b-gap: 16px;
+  --b-gap-m: 24px;
+  --b-gap-b: 36px;
+  --b-padding: 16px;
+  --b-padding-m: 24px;
+  --b-padding-b: 36px;
+  --b-padding-block: 14px;
+  --b-padding-inline: 16px;
+  --b-border-radius: 16px;
+  --b-margin: 20px;
+  --b-margin-block: 16px;
+
+  // Forms ---------------------------------------------------------------------
+
+  --f-control-gap: 8px;
+  --f-control-padding: 16px;
+
+  // Media ---------------------------------------------------------------------
+
+  --xs: $xs;
+  --sm: $sm;
+  --md: $md;
+  --lg: $lg;
+  --xl: $xl;
+  --xxl: $xxl;
+
+  // Layout --------------------------------------------------------------------
+
+  --l-container: 1184px; // Общая ширина контейнера
+  --l-wrapper: 1024px; // Ширина внутреннего контейнера
+  --l-content: 824px; // Ширина области контента
+  --l-container-block: 464px; // Ширина блока
+
+  @media (min-width: 1400px) {
+    --l-container: 1304px; // Общая ширина контейнера
+    --l-content: 944px; // Ширина области контента
+  }
+}

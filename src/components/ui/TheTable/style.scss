@@ -1,0 +1,46 @@
+.table {
+  width: 100%;
+
+  border-spacing: 0;
+  border: 0;
+}
+
+.table__header {
+  .table__cell {
+    @include text-mini;
+  }
+}
+
+.table__body .table__row:first-child .table__cell {
+  padding-top: calc(var(--b-padding-block) + 20px);
+}
+
+.table__cell {
+  @include text-main;
+
+  padding-block: var(--b-padding-block);
+
+  border-bottom: 1px solid var(--Border);
+
+  &:not(:first-child):not(:last-child) {
+    padding-inline: calc(var(--b-padding-inline) / 2);
+  }
+
+  &:last-child {
+    padding-left: calc(var(--b-padding-block) / 2);
+  }
+
+  &:first-child {
+    padding-right: calc(var(--b-padding-block) / 2);
+  }
+}
+
+.table__cell--left {
+  text-align: left;
+}
+.table__cell--center {
+  text-align: center;
+}
+.table__cell--right {
+  text-align: right;
+}

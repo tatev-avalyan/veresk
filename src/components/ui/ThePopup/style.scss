@@ -1,0 +1,58 @@
+.popup-enter-active {
+  animation: notifications-fade-in 0.15s ease-in-out;
+}
+.popup-leave-active {
+  animation: notifications-fade-in 0.15s ease-in-out reverse;
+}
+
+.popup {
+  display: flex;
+  align-items: center;
+  gap: var(--b-gap);
+
+  width: 100%;
+  max-width: 450px;
+  padding: calc(var(--b-padding) / 2 * 3);
+
+  border-radius: var(--b-border-radius);
+  background-color: var(--SurfaceVariant2);
+
+  position: fixed;
+  left: 50%;
+  bottom: 115px;
+  transform: translateX(-50%);
+  z-index: 99;
+
+  transition: opacity 0.15s ease-in-out;
+}
+
+.popup__icon {
+  flex-shrink: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 24px;
+  height: 24px;
+
+  cursor: pointer;
+
+  svg {
+    width: 14px;
+    height: 14px;
+  }
+}
+
+.popup__body {
+  flex-grow: 1;
+}
+
+@keyframes notifications-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

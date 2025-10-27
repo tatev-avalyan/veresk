@@ -1,0 +1,91 @@
+.pay-ident-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--b-gap);
+
+  width: 100%;
+  height: 100%;
+  padding: var(--b-padding);
+  border-radius: var(--b-border-radius);
+  background-color: var(--Surface);
+
+  transition: all 0.3s ease;
+
+  position: relative;
+}
+
+.pay-ident-item__ident-info {
+  display: flex;
+  justify-content: space-between;
+  flex-grow: 1;
+  gap: var(--b-gap);
+
+  width: 100%;
+}
+
+.pay-ident-item__ident {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.pay-ident-item__ident-title {
+  @include text-main;
+}
+
+.pay-ident-item__ident-number {
+  @include text-mini;
+  color: var(--OnSurfaceAdditional);
+}
+
+.pay-ident-item__cost {
+  flex-shrink: 0
+}
+
+.pay-ident-item__value {
+  @include text-sub-main;
+  text-align: end;
+  margin-bottom: 4px;
+}
+
+.pay-ident-item__date {
+  @include text-micro;
+  text-align: end;
+  color: var(--OnSurfaceAdditional);
+}
+
+.pay-ident-item__address-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  color: var(--OnSurfaceAdditional);
+}
+
+.pay-ident-item__address {
+  @include text-mini;
+}
+
+.pay-ident-item__organization {
+  @include text-mini;
+}
+
+.pay-ident-item__check {
+  opacity: 0;
+  visibility: hidden;
+
+  position: absolute;
+  bottom: var(--b-padding);
+  right: var(--b-padding);
+}
+
+.pay-ident-card {
+  &:hover,
+  &.checked {
+    .pay-ident-item__check {
+      opacity: 1;
+      visibility: visible;
+    }
+  }
+}

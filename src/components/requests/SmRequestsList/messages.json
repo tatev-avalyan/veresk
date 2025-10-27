@@ -1,0 +1,14 @@
+{
+  "ru": {
+    "year_field": "год",
+    "request_date_fileld": "Заявка от {0}",
+    "request_number_field": "№ {0}",
+    "create_request": "Создать заявку"
+  },
+  "en": {
+    "year_field": "",
+    "request_date_fileld": "Application dated {0}",
+    "request_number_field": "# {0}",
+    "create_request": "Create a request"
+  }
+}

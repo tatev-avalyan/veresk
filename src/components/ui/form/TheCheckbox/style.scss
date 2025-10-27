@@ -1,0 +1,42 @@
+.checkbox {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(var(--f-control-gap) * 2);
+
+  color: var(--ElmEnable);
+
+  &:hover:not(.checkbox--disabled) {
+    color: var(--ElmHover);
+  }
+
+  &:active:not(.checkbox--disabled) {
+    color: var(--ElmHover);
+  }
+}
+
+.checkbox--big {
+  .checkbox__label {
+    @include text-main;
+  }
+}
+
+.checkbox--disabled {
+  color: var(--ElmDisable);
+}
+
+.checkbox__control {
+  flex-shrink: 0;
+  margin-bottom: 0;
+
+  cursor: pointer;
+
+  &:focus {
+    outline: none;
+  }
+}
+
+.checkbox__label {
+  @include text-main;
+
+  cursor: pointer;
+}

@@ -1,0 +1,65 @@
+.typography {
+  .text-h0 {
+    @include text-h0();
+  }
+  .text-h1 {
+    @include text-h1();
+  }
+  .text-h2 {
+    @include text-h2();
+  }
+  .text-h3 {
+    @include text-h3();
+  }
+  .text-main {
+    @include text-main();
+  }
+  .text-mini {
+    @include text-mini();
+  }
+  .text-micro {
+    @include text-micro();
+  }
+  .text-sub-main {
+    @include text-sub-main();
+  }
+  .text-btn-main {
+    @include text-btn-main();
+  }
+  .text-btn-mini {
+    @include text-btn-mini();
+  }
+}
+
+.typography__grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-column: 6 / 1;
+  row-gap: 15px;
+}
+
+.typography__title,
+.typography__item,
+.typography__name,
+.typography__style,
+.typography__size,
+.typography__line-height,
+.typography__example,
+.typography__using {
+  padding: 15px;
+  margin: 0;
+  border-bottom: 1px solid gray;
+}
+
+.typography__title {
+  @include text-sub-main();
+}
+
+.typography__using {
+  cursor: pointer;
+
+  code {
+    display: inline-block;
+    width: max-content;
+  }
+}

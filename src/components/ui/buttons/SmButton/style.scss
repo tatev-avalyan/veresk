@@ -1,0 +1,144 @@
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+
+  // min-width: 328px;
+  height: 56px;
+  padding: 18px;
+
+  border: {
+    width: 1px;
+    style: solid;
+    radius: 16px;
+  }
+
+  @include text-btn-main;
+
+  cursor: pointer;
+  transition: background-color 0.3s, border-color 0.3s;
+
+  &:hover:not(:disabled) {
+    transition: background-color 0.15s, border-color 0.15s;
+  }
+}
+
+$types: (
+  'primary': 'Primary', 
+  'secondary': 'Secondary', 
+  'success': 'Success', 
+  'error': 'Error', 
+  'warning': 'Warning', 
+  'info': 'Info'
+);
+
+@each $key, $type in $types {
+  .button--#{$key} {
+    background-color: var(--#{$type});
+    border-color: var(--#{$type});
+    color: var(--On#{$type});
+
+    &:hover:not(.button--loading),
+    &:hover:not(:disabled) {
+      background-color: var(--#{$type});
+      border-color: var(--#{$type});
+    }
+
+    &:active:not(.button--loading) {
+      background-color: transparent;
+      border-color: var(--#{$type});
+      color: var(--#{$type});
+    }
+  }
+}
+
+.button--text {
+  background-color: transparent;
+  border-color: transparent;
+  color: var(--Primary);
+
+  &:hover:not(.button--loading),
+  &:hover:not(:disabled) {
+    color: var(--Primary);
+  }
+
+  &:active:not(.button--loading) {
+    color: var(--Primary);
+  }
+
+  &:disabled:not(.button--loading) {
+    color: var(--Primary);
+  }
+}
+
+.button--loading {
+  cursor: default;
+}
+
+.button--disabled {
+  cursor: default;
+
+  background-color: var(--PrimaryDisable);
+  border-color: var(--PrimaryDisable);
+  color: var(--OnPrimaryDisable);
+
+  &:hover:not(.button--loading) {
+    background-color: var(--PrimaryDisable);
+    border-color: var(--PrimaryDisable);
+    color: var(--OnPrimaryDisable);
+  }
+}
+
+.button--small {
+  gap: 8px;
+
+  min-width: 40px;
+  height: 40px;
+  padding: 8px;
+
+  border-radius: 12px;
+}
+
+.button--middle {
+  gap: calc(var(--b-gap) / 2);
+
+  min-width: 40px;
+  height: auto;
+  padding: 12px;
+
+  border-radius: 12px;
+
+  @include text-mini;
+}
+
+.button--big {
+  gap: 8px;
+
+  min-width: 60px;
+  height: 60px;
+  padding: 18px;
+
+  border-radius: 12px;
+}
+
+.button--auto {
+  gap: 8px;
+
+  width: auto;
+  min-width: auto;
+  height: 60px;
+  padding: 16px;
+  
+  border-radius: 12px;
+  
+  @media (min-width: $sm) {
+    padding: 18px;
+  }
+}
+
+.button__loading {
+  @include circle-animation(0.8s);
+
+  width: 24px;
+  height: 24px;
+}

@@ -1,0 +1,20 @@
+.textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  resize: none;
+  min-height: 39px;
+
+  @include text-main;
+  color: var(--SurfaceInverse);
+
+  border: none;
+  border-radius: var(--b-border-radius);
+  background-color: var(--Surface);
+  padding-block: calc(var(--b-padding-inline) / 2);
+  padding-inline: calc(var(--b-padding-inline) - 3px);
+
+  &:focus-visible {
+    outline: none;
+  }
+}

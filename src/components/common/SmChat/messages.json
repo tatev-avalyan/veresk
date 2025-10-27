@@ -1,0 +1,24 @@
+{
+  "ru": {
+    "go_back": "Назад",
+    "copy_info_button": "Скопировать всю информацию",
+    "end_help": "Спасибо, проблема решена",
+    "call_operator": "Позвать оператора",
+    "another_question": "Другой вопрос",
+    "chat_user": "[Пользователь]:",
+    "chat_bot": "[Бот]:",
+    "big_file_text": "Разрешено добавлять файлы, не превышающие {n}Мбайт. Размер файла превышает ограничение:",
+    "accept": "ОК"
+  },
+  "en": {
+    "go_back": "Go back",
+    "copy_info_button": "Copy all information",
+    "end_help": "Thank you, problem solved",
+    "call_operator": "Call the operator",
+    "another_question": "Another question",
+    "chat_user": "[User]:",
+    "chat_bot": "[Bot]:",
+    "big_file_text": "Allowed to add files not exceeding {n}Mb. File size exceeds limit:",
+    "accept": "OK"
+  }
+}

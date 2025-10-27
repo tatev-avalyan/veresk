@@ -1,0 +1,4 @@
+.default-preloader {
+  @include circle-animation(1.2s);
+  color: var(--Primary);
+}

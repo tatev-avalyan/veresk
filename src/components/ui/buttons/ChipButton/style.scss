@@ -1,0 +1,49 @@
+.chip-button {
+  display: inline-flex;
+  // justify-content: center;
+  align-items: center;
+  gap: 8px;
+
+  padding: 12px;
+  @include text-mini;
+  transition: background-color 0.3s, border-color 0.3s, color 0.3s;
+
+  border: {
+    width: 1px;
+    style: solid;
+    color: var(--Secondary);
+    radius: 12px;
+  }
+  background-color: var(--Secondary);
+  color: var(--OnSecondary);
+
+  &:hover:not(:disabled):not(.chip-button--active) {
+    background-color: var(--SecondaryHover);
+    border-color: var(--SecondaryHover);
+
+    transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+    cursor: pointer;
+  }
+
+  &:active:not(:disabled):not(.chip-button--active) {
+    background-color: transparent;
+    border-color: var(--SecondaryPress);
+    color: var(--SecondaryPress);
+
+    transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+    cursor: pointer;
+  }
+
+  &:disabled {
+    background-color: var(--SecondaryDisable);
+    border-color: var(--SecondaryDisable);
+    color: var(--OnSecondaryDisable);
+  }
+}
+
+.chip-button--active:not(:disabled) {
+  background-color: var(--Primary);
+  border-color: var(--Primary);
+  color: var(--OnPrimary);
+  cursor: pointer;
+}

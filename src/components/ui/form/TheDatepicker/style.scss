@@ -1,0 +1,340 @@
+.datepicker {
+  width: 100%;
+  min-width: 288px;
+  height: auto;
+  min-height: 61px;
+  padding-block: calc(var(--f-control-padding) / 2);
+  padding-inline: var(--f-control-padding);
+
+  border-bottom: 1px solid var(--Border);
+
+  position: relative;
+
+  transition: border-color 0.3s;
+
+  .dp__main {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    > div {
+      width: 100vw;
+
+			@media (min-width: $sm) {
+				width: 100%;
+			}
+    }
+
+		.dp--menu-wrapper {
+      width: 100vw;
+			top: 53px !important;
+			left: -25px!important;
+
+			@media (min-width: $sm) {
+				width: 100%;
+				left: unset;
+			}
+    }
+  }
+
+	.dp__overlay_cell:not(.dp__overlay_cell_active) {
+		color: var(--Label)
+	}
+}
+
+.datepicker__label {
+  display: flex;
+  width: 100%;
+  height: 36px;
+  flex-direction: column;
+  justify-content: center;
+
+  color: var(--Label);
+
+  position: absolute;
+  top: calc(var(--f-control-padding));
+  left: var(--f-control-padding);
+
+  transition: font-size 0.3s, height 0.3s;
+
+  padding-left: 36px;
+
+  &.active {
+    @include text-micro;
+
+    height: auto;
+
+    top: 7px;
+  }
+}
+
+.datepicker-menu {
+  --dp-background-color: var(--Background);
+  --dp-text-color: var(--OnSecondary);
+  --dp-hover-color: transparent;
+  --dp-hover-text-color: var(--Title);
+  --dp-hover-icon-color: var(--Primary);
+  --dp-primary-color: var(--Primary);
+  --dp-primary-disabled-color: var(--PrimaryDisable);
+  --dp-primary-text-color: var(--BodyInverse);
+  // --dp-secondary-color: var(--BodyInverse);
+  --dp-secondary-color: var(--OnSurfaceTitle);
+  --dp-border-color: transparent;
+  --dp-disabled-color: var(--PrimaryDisable);
+  --dp-disabled-color-text: var(--OnPrimaryDisable)
+  --dp-scroll-bar-background: var(--Background);
+  --dp-scroll-bar-color: var(--Primary);
+  --dp-success-color: var(--Success);
+  --dp-success-color-disabled: var(--SuccessHover);
+  --dp-icon-color: var(--OnSurfaceBody);
+  --dp-error-color: rgba(var(--Error-rgb), 0.4);
+  --dp-marker-color: var(--Error);
+  --dp-range-between-dates-background-color: transparent;
+  --dp-range-between-dates-text-color: var(--Title);
+  --dp-range-between-border-color: transparent;
+
+	width: 100%;
+
+	@media (min-width: $sm) {
+		width: 464px;
+	}
+
+  font-family: 'Montserrat';
+
+  border: none;
+  border-radius: var(--b-border-radius);
+  // box-shadow: 0px 8px 25px 0px rgba(var(--BackgroundRGB), .7);
+
+  &:focus {
+    border: none;
+  }
+
+  .dp__overlay {
+    font-family: 'Montserrat';
+  }
+
+  .dp__menu_inner {
+    padding: 16px 10px;
+  }
+
+  .dp__inner_nav {
+    color: var(--OnSurfaceBody);
+    
+    &:hover {
+      color: var(--OnSecondary);
+    }
+  }
+
+  .dp__month_year_select {
+    @include text-sub-main();
+    color: var(--OnSurfaceTitle);
+  }
+
+	.dp__icon {
+		color: var(--Icon)
+	}
+}
+
+.datepicker-calendar {
+  padding: 0 63px;
+
+  .dp__calendar_row {
+    justify-content: space-between;
+  }
+
+  .dp__calendar_header {
+    justify-content: space-between;
+  }
+
+  .dp__calendar_header_separator {
+    height: 8px;
+  }
+
+  .dp__calendar_header_item {
+    flex-grow: 0;
+    @include text-main();
+    width: 25px;
+    height: unset;
+    padding: 0;
+    margin: 0 8px;
+    text-transform: uppercase;
+
+    color: var(--Additional);
+
+    &:first-of-type {
+      margin-left: 0;
+    }
+
+    &:last-of-type {
+      margin-right: 0;
+    }
+  }
+
+  .dp__calendar_row {
+    margin-left: -8px;
+    margin-right: -8px;
+  }
+
+  .dp__calendar_item {
+    display: flex;
+    justify-content: center;
+    flex-grow: 0;
+    padding: 0 8px;
+
+		color: var(--dp-secondary-color);
+
+		.dp__date_hover {
+			color: var(--dp-secondary-color);
+		}
+
+    &:last-of-type {
+      border-top-right-radius: 8px;
+      border-bottom-right-radius: 8px;
+    }
+
+    &:first-of-type {
+      border-top-left-radius: 8px;
+      border-bottom-left-radius: 8px;
+    }
+
+    &:hover {
+      cursor: pointer;
+    }
+
+    &:has(> .dp__cell_offset):hover,
+    .dp__cell_offset.dp__pointer {
+      cursor: default;
+    }
+
+    &:has(> .dp__range_start) {
+      border-top-left-radius: 8px;
+      border-bottom-left-radius: 8px;
+
+      padding-left: 0;
+      margin-left: 8px;
+
+      &:last-of-type {
+        border-top-right-radius: 8px;
+        border-bottom-right-radius: 8px;
+      }
+    }
+
+    &:has(> .dp__range_end) {
+      border-top-right-radius: 8px;
+      border-bottom-right-radius: 8px;
+
+      padding-right: 0;
+      margin-right: 8px;
+
+      &:first-of-type {
+        border-top-left-radius: 8px;
+        border-bottom-left-radius: 8px;
+      }
+    }
+
+    &:has(> .dp__range_between, .dp__range_start, .dp__range_end) {
+      background-color: rgba(var(--PrimaryRGB), 0.35);
+			color: var(--Title);
+			&:hover {
+				color: var(--Title)
+			}
+    }
+
+    &:has(> .dp__date_hover_end) {
+      &:hover {
+        background-color: rgba(var(--PrimaryRGB), 0.35);
+
+        border-top-right-radius: 8px;
+        border-bottom-right-radius: 8px;
+      }
+    }
+
+    &:has(> .dp__date_hover_start) {
+      &:hover {
+        background-color: rgba(var(--PrimaryRGB), 0.35);
+
+        border-top-left-radius: 8px;
+        border-bottom-left-radius: 8px;
+      }
+    }
+  }
+
+  .dp__calendar_row .dp__calendar_item {
+    &:first-of-type {
+      padding-left: 0;
+      margin-left: 8px;
+    }
+
+    &:last-of-type {
+      padding-right: 0;
+      margin-right: 8px;
+    }
+  }
+
+  .dp__today:not(.dp__range_start, .dp__range_end, .dp__active_date) {
+    border: none;
+    color: var(--Primary);
+    font-weight: 700;
+  }
+}
+
+.datepicker-cell {
+  width: 32px;
+  height: 32px;
+
+  border-radius: 8px;
+
+  @include text-main();
+  padding: 0;
+  // margin: 0 8px;
+
+  &:hover:not(
+      .dp__active_date,
+      .dp__range_start,
+      .dp__range_end,
+      .dp__date_hover_end,
+      .dp__date_hover_start,
+      .dp__cell_offset,
+			.dp__cell_disabled
+    ) {
+    border: 1px solid var(--BorderHover);
+  }
+}
+
+.dp__cell_disabled {
+	color: var(--OnSurfaceDisabled)
+}
+
+.datepicker-input {
+  width: 100%;
+
+  @include text-main;
+
+  margin-top: 16px;
+  padding-top: 0px;
+
+  color: var(--Body);
+
+  background: transparent;
+  border: none;
+
+  .dp__input_icon {
+    position: unset;
+  }
+}
+
+.dp__clear_icon,
+.dp__input_icon {
+  top: calc(50% + 4px);
+}
+
+.dp__input_icon {
+  padding-left: 0;
+}
+
+.dp__clear_icon {
+  padding-right: 0;
+}
+
+.dp__arrow_bottom {
+  border: none;
+}

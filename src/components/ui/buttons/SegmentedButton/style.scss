@@ -1,0 +1,88 @@
+$transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+
+.segmented-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+
+  width: auto;
+  height: auto;
+  padding-block: 11px;
+  padding-inline: 12px;
+
+  background-color: var(--Background);
+  border: {
+    width: 1px;
+    style: solid;
+    color: var(--Border);
+  }
+
+  @include text-main;
+  color: var(--OnSecondary);
+
+  transition: background-color .3s, border-color .3s, color .3s;
+
+  .theme-light & {
+    &:not(.segmented-button--active) {
+      background-color: transparent;
+      color: var(--Secondary);
+    }
+  }
+  
+  &:hover:not(:disabled) {
+    cursor: pointer;
+    background-color: var(--Background);
+    border-color: var(--BorderHover);
+
+    transition: $transition;
+  }
+
+  &:active:not(:disabled) {
+    cursor: pointer;
+    background-color: var(--Background);
+    border-color: var(--BorderPress);
+
+    transition: $transition;
+  }
+
+  &:disabled {
+    background-color: var(--Background);
+    border-color: var(--BorderDisable);
+    color: var(--SecondaryDisable);
+  }
+}
+
+.segmented-button--active {
+  background-color: var(--Secondary);
+  border-color: var(--Border);
+  color: var(--OnSecondary);
+
+  &:hover:not(:disabled) {
+    cursor: pointer;
+    background-color: var(--SecondaryHover);
+    border-color: var(--Border);
+
+    transition: $transition;
+  }
+
+  &:active:not(:disabled) {
+    cursor: pointer;
+    background-color: var(--Secondary);
+    border-color: var(--Border);
+
+    transition: $transition;
+  }
+}
+
+.segmented-button--left {
+  border-radius: 12px 0px 0px 12px;
+}
+
+.segmented-button--right {
+  border-radius: 0px 12px 12px 0px;
+}
+
+.segmented-button-set__button:not(:last-child) {
+  border-right: none;
+}

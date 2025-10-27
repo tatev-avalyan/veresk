@@ -1,0 +1,100 @@
+{
+  "ru": {
+    "view_title": "Заявки",
+    "no_data_title": "Нет данных",
+    "buttons": {
+      "no_closed": "Текущие",
+      "closed": "История",
+      "pay": "Оплатить",
+      "reopen": "Переоткрыть",
+      "confirm": "Подтвердить завершение",
+      "create_request": "Создать заявку"
+    },
+    "breadcrumbs": {
+      "requests": "Заявки",
+      "request_name": "Заявка от {0}",
+      "new_request": "Новая заявка"
+    },
+    "no_requests": "У вас пока нет ни одной заявки",
+    "no_requests_description": "Заявки создаются для устранения поломок в квартире, подъезде или дворе, а так же решение вопросов юридического характера",
+    "create_request": "Создать заявку",
+    "no_personal_accounts": "Нет лицевых счетов",
+    "no_personal_accounts_detail": "У вас пока нет лицевых счетов, по которым можно создать заявку",
+    "connect_personal_account": "Подключить лицевой счет",
+    "all_requests_closed": "Все заявки выполнены",
+    "all_requests_closed_description": "Похоже у вас все в порядке. <br/><br/>Заметили поломку в квартире, подъезде, дворе или возникли вопросы по приборам учёта, создайте новую заявку",
+    "form": {
+      "ident_label": "Лицевой счет",
+      "type_label": "Тип заявки",
+      "sub_type_label": "Неисправность",
+      "detail_sub_type_label": "Подробный вид",
+      "description_label": "Опишите проблему",
+      "file_attach_warning": "Вы можете прикрепить до 5 файлов, суммарный вес не более 10 мб. Поддерживаемые форматы: jpg, png, gif, pdf, doc, docx"
+    },
+    "errors": {
+      "select_ident": "Выберите лицевой счет",
+      "select_type": "Выберите тип заявки",
+      "describe_issue": "Вкратце опишите проблему"
+    },
+    "pushes": {
+      "request_has_been_created": "Заявка № {0} создана.",
+      "request_creating_error": "При создании заявки произошла ошибка: {0}"
+    },
+    "emergency_works": {
+      "header": "Аварийные работы",
+      "title": "Описание",
+      "dateStart": "Дата начала",
+      "dateEnd": "Дата окончания",
+      "description": "По данному адресу уже ведутся аварийные работы. Пожалуйста, не создавайте новые заявки до указанного срока завершения, если они касаются общего благоустройства дома."
+    }
+  },
+  "en": {
+    "view_title": "Requests",
+    "no_data_title": "No data",
+    "buttons": {
+      "no_closed": "Current",
+      "closed": "Archive",
+      "pay": "Pay",
+      "reopen": "Reopen",
+      "confirm": "Confirm completion",
+      "create_request": "Create a request"
+    },
+    "breadcrumbs": {
+      "requests": "Requests",
+      "request_name": "Request from {0}",
+      "new_request": "New request"
+    },
+    "no_requests": "You don't have any requests yet",
+    "no_requests_description": "Applications are created to eliminate breakdowns in an apartment, entrance or yard, as well as to resolve legal issues",
+    "create_request": "Create a request",
+    "no_personal_accounts": "No personal accounts",
+    "no_personal_accounts_detail": "You do not yet have a personal accounts for which you can create an request",
+    "connect_personal_account": "Connect personal account",
+    "all_requests_closed": "All requests have been completed",
+    "all_requests_closed_description": "Looks like you're doing fine. <br/><br/>If you notice a breakdown in your apartment, entrance, or yard, or have questions about your metering devices, please create a new request",
+    "form": {
+      "ident_label": "Personal account",
+      "type_label": "Request type",
+      "sub_type_label": "Malfunction",
+      "detail_sub_type_label": "Detail mailfunction type",
+      "description_label": "Describe the problem",
+      "file_attach_warning": "You can attach up to 5 files, the total weight is no more than 10 MB. Supported formats: jpg, png, gif, pdf, doc, docx"
+    },
+    "errors": {
+      "select_ident": "Select your personal account",
+      "select_type": "Select request type",
+      "describe_issue": "Briefly describe the problem"
+    },
+    "pushes": {
+      "request_has_been_created": "Request # {0} has been created.",
+      "request_creating_error": "An error occurred while creating a request: {0}."
+    },
+    "emergency_works": {
+      "header": "Emergency work",
+      "title": "Description",
+      "dateStart": "Start date",
+      "dateEnd": "End date",
+      "description": "Emergency work is already underway at this address. Please do not create new applications before the stated deadline if they are for general home improvement."
+    }
+  }
+}

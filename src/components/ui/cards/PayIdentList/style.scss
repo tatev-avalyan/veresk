@@ -1,0 +1,15 @@
+.pay-ident-list {
+  .list__items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--b-gap);
+  }
+
+  .list__item {
+    padding: 0;
+    border-bottom: 0;
+
+    flex: 0 1 calc(50% - var(--f-control-gap));
+    min-height: 172px;
+  }
+}
